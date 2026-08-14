@@ -61,7 +61,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
 <body class="bg-gray-50 pt-24 px-6">
     <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-lg p-8">
         <h1 class="text-2xl font-bold text-red-600 mb-2">Outlook Kalender Koppeling</h1>
-        <p class="text-gray-500 mb-6">Abonneer Outlook op jouw persoonlijke Hrit-kalender. Taken, meetings en contract-vervaldatums verschijnen automatisch.</p>
+        <p class="text-gray-500 mb-6">Abonneer Outlook op jouw persoonlijke TalentFlow-kalender. Taken, meetings en contract-vervaldatums verschijnen automatisch.</p>
 
         <?php if ($token): ?>
             <div class="mb-6">
@@ -76,9 +76,9 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 <p id="copy_msg" class="text-green-600 text-xs mt-1 hidden">URL gekopieerd!</p>
             </div>
 
-            <div class="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-6">
-                <h2 class="font-bold text-blue-800 mb-3">Hoe toe te voegen in Outlook</h2>
-                <ol class="text-sm text-blue-900 space-y-2 list-decimal list-inside">
+            <div class="bg-forest-50 border border-forest-200 rounded-lg p-5 mb-6">
+                <h2 class="font-bold text-forest-800 mb-3">Hoe toe te voegen in Outlook</h2>
+                <ol class="text-sm text-forest-900 space-y-2 list-decimal list-inside">
                     <li>Open <strong>Outlook</strong> (desktop of web)</li>
                     <li>Ga naar <strong>Kalender</strong></li>
                     <li>Klik op <strong>"Kalender toevoegen"</strong></li>
@@ -88,7 +88,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 </ol>
             </div>
 
-            <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-4 mb-6 text-sm text-yellow-800">
+            <div class="bg-copper-50 border border-copper-200 rounded-lg p-4 mb-6 text-sm text-copper-800">
                 <strong>Let op:</strong> deze URL geeft toegang tot jouw kalenderdata. Deel hem niet met anderen.
                 Als je de URL wil herinstellen (bv. bij verlies), genereer dan een nieuw token de oude URL werkt dan niet meer.
             </div>
@@ -104,7 +104,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             </div>
 
         <?php else: ?>
-            <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-5 mb-6 text-sm text-yellow-800">
+            <div class="bg-copper-50 border border-copper-200 rounded-lg p-5 mb-6 text-sm text-copper-800">
                 Je hebt nog geen kalender URL. Genereer er een om te beginnen.
             </div>
         <?php endif; ?>

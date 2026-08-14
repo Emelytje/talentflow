@@ -114,7 +114,7 @@ function readMoreCell($text, $limit = 40) {
     }
     $short = htmlspecialchars(mb_substr($text, 0, $limit));
     $jsonFull = json_encode($text);
-    return "<span class='short-text'>{$short}... <a href='#' class='text-blue-600 text-xs hover:underline' onclick='event.stopPropagation(); toggleText(this, {$jsonFull}); return false;'>meer</a></span>";
+    return "<span class='short-text'>{$short}... <a href='#' class='text-forest-600 text-xs hover:underline' onclick='event.stopPropagation(); toggleText(this, {$jsonFull}); return false;'>meer</a></span>";
 }
 ?>
 <!DOCTYPE html>
@@ -148,7 +148,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             padding: 0;
             padding-top: 70px;
         }
-        h1 { font-size: 2.5rem; font-weight: bold; color: rgb(255, 0, 0);}
+        h1 { font-size: 2.5rem; font-weight: bold; color: #234a34;}
         table {
             width: 100%;
             border-collapse: collapse;
@@ -163,7 +163,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             border-bottom: 1px solid #dee2e6;
         }
         table th {
-            background-color: rgb(224, 11, 11);
+            background-color: #234a34;
             color: #ffffff;
             font-weight: bold;
             position: sticky;
@@ -178,7 +178,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         table tr:hover { background-color: #f1f3f5; }
         .container { max-width: 1200px; padding: 20px; }
         .form-control { width: 100%; padding: 10px; border: 1px solid #ced4da; border-radius: 5px; font-size: 1rem; }
-        .form-control:focus { border-color: rgb(255,0,0); outline: none; }
+        .form-control:focus { border-color: #234a34; outline: none; }
 
         .sticky-actions {
             position: sticky;
@@ -210,7 +210,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             background: white;
         }
         .pagination a:hover { background-color: #f1f3f5; }
-        .pagination a.active { background-color: rgb(255,0,0); color: white; border-color: rgb(255,0,0); }
+        .pagination a.active { background-color: #234a34; color: white; border-color: #234a34; }
     </style>
 </head>
 <body class="bg-gray-50 text-gray-900">
@@ -282,11 +282,11 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             <div class="w-3/4">
                 <div class="sticky-actions mb-6">
                     <div class="actions-inner">
-                        <a href="voeg_consultants" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 whitespace-nowrap">Add Consultant</a>
+                        <a href="voeg_consultants" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700 whitespace-nowrap">Add Consultant</a>
                         <button type="button" onclick="submitDeleteForm()" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 whitespace-nowrap">Delete Selected</button>
-                        <button type="button" onclick="submitEditForm()" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 whitespace-nowrap">Edit Selected</button>
-                        <button type="button" onclick="submitAddToVacancyForm()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 whitespace-nowrap">Add to Vacancy</button>
-                        <button type="button" onclick="submitOpenMapForm()" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 whitespace-nowrap">Open Map</button>
+                        <button type="button" onclick="submitEditForm()" class="bg-copper-500 text-white px-4 py-2 rounded-lg hover:bg-copper-600 whitespace-nowrap">Edit Selected</button>
+                        <button type="button" onclick="submitAddToVacancyForm()" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700 whitespace-nowrap">Add to Vacancy</button>
+                        <button type="button" onclick="submitOpenMapForm()" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700 whitespace-nowrap">Open Map</button>
                         <button type="button" onclick="submitChangeStatusForm()" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 whitespace-nowrap">Change Status</button>
                     </div>
                 </div>
@@ -337,7 +337,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                 <td><?= readMoreCell($row['connected_vacancies']) ?></td>
                                 <td onclick="event.stopPropagation()">
                                     <?php if ($row['directory']): ?>
-                                        <a href="../<?= htmlspecialchars($row['directory']) ?>" target="_blank" class="text-indigo-600 hover:underline">View Resume</a>
+                                        <a href="../<?= htmlspecialchars($row['directory']) ?>" target="_blank" class="text-forest-600 hover:underline">View Resume</a>
                                     <?php else: ?>
                                         No Directory
                                     <?php endif; ?>
@@ -429,10 +429,10 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             const span = link.parentElement;
             const isShort = link.textContent === 'meer';
             if (isShort) {
-                span.innerHTML = fullText.replace(/</g, '&lt;') + ' <a href="#" class="text-blue-600 text-xs hover:underline" onclick="event.stopPropagation(); toggleText(this, ' + JSON.stringify(fullText) + '); return false;">minder</a>';
+                span.innerHTML = fullText.replace(/</g, '&lt;') + ' <a href="#" class="text-forest-600 text-xs hover:underline" onclick="event.stopPropagation(); toggleText(this, ' + JSON.stringify(fullText) + '); return false;">minder</a>';
             } else {
                 const short = fullText.substring(0, 40);
-                span.innerHTML = short + '... <a href="#" class="text-blue-600 text-xs hover:underline" onclick="event.stopPropagation(); toggleText(this, ' + JSON.stringify(fullText) + '); return false;">meer</a>';
+                span.innerHTML = short + '... <a href="#" class="text-forest-600 text-xs hover:underline" onclick="event.stopPropagation(); toggleText(this, ' + JSON.stringify(fullText) + '); return false;">meer</a>';
             }
         }
     </script>

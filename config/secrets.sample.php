@@ -20,4 +20,10 @@ return [
     // Laat leeg om de omgevingsvariabele ANTHROPIC_API_KEY te gebruiken.
     'anthropic_api_key' => '',
     'anthropic_model'   => 'claude-opus-5',
+
+    // --- E-mail (SMTP, voor 2FA / notificaties) ---
+    'smtp_host' => getenv('SMTP_HOST') ?: 'smtp.gmail.com',
+    'smtp_port' => (int)(getenv('SMTP_PORT') ?: 587),
+    'smtp_user' => getenv('SMTP_USER') ?: '',
+    'smtp_pass' => getenv('SMTP_PASS') ?: '',
 ];

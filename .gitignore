@@ -19,3 +19,6 @@
 Thumbs.db
 .idea/
 .vscode/
+
+# Demo-only lokale CDN-kopieën (pagina's gebruiken de CDN op hosting)
+/assets/

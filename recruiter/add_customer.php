@@ -105,7 +105,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 <input type="text" id="additional_phone_number" name="additional_phone_number" placeholder="Enter additional phone number" maxlength="15" class="w-full border border-black rounded-lg p-2">
             </div>
 
-            <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Add Customer</button>
+            <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Add Customer</button>
         </form>
         <div class="mt-4 text-center">
             <a href="view_customers" class="bg-gray-600 text-white px-4 py-2 rounded-lg hover:bg-gray-700">Go Back</a>

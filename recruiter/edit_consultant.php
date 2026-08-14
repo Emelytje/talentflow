@@ -227,7 +227,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                         </div>
                     <?php endforeach; ?>
                 </div>
-                <button type="button" onclick="addLanguageField()" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 mt-2">Add Language</button>
+                <button type="button" onclick="addLanguageField()" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700 mt-2">Add Language</button>
             </div>
             <div class="mb-4">
                 <label for="skills" class="block text-gray-700 font-bold">Skills</label>
@@ -268,7 +268,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 </div>
             </div>
 
-            <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Save Changes</button>
+            <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Save Changes</button>
         </form>
     </div>
     <div class="mt-4 text-center pb-8">

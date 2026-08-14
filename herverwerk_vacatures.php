@@ -167,7 +167,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
     <div class="bg-white rounded-lg shadow p-6 mb-6">
         <p class="text-gray-600 mb-1">Totaal vacatures: <strong><?= $total ?></strong></p>
         <p class="text-gray-600 mb-4">Met bestand (herverwerkt): <strong><?= $withFile ?></strong></p>
-        <p class="text-sm text-yellow-700 bg-yellow-50 border border-yellow-200 rounded p-3 mb-4">
+        <p class="text-sm text-copper-700 bg-copper-50 border border-copper-200 rounded p-3 mb-4">
             ⚠️ Dit overschrijft de huidige beschrijving van <strong>alle</strong> vacatures met een nieuw AI-samenvatting op basis van het originele bestand. Vacatures zonder bestand worden overgeslagen.
         </p>
         <?php if (!$processed): ?>
@@ -226,7 +226,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
     </div>
     <?php endif; ?>
 
-    <a href="bekijk_vacaturen" class="text-sm text-red-600 hover:underline">← Terug naar vacatures</a>
+    <a href="recruiter/bekijk_vacaturen" class="text-sm text-red-600 hover:underline">← Terug naar vacatures</a>
 </div>
 </body>
 </html>

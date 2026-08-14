@@ -55,7 +55,7 @@ function renderList(array $items, string $empty = '—'): string {
 }
 
 function diffClass(string $a, string $b): string {
-    return $a === $b ? '' : 'ring-2 ring-yellow-400';
+    return $a === $b ? '' : 'ring-2 ring-copper-400';
 }
 ?>
 <!DOCTYPE html>
@@ -184,12 +184,12 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 <tr class="hover:bg-gray-50">
                     <td class="row-label cell">Status</td>
                     <td class="cell text-sm">
-                        <span class="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-2 py-0.5 rounded-full">
+                        <span class="inline-block bg-forest-100 text-forest-700 text-xs font-semibold px-2 py-0.5 rounded-full">
                             <?= htmlspecialchars($c1['status'] ?? '—') ?>
                         </span>
                     </td>
                     <td class="cell text-sm">
-                        <span class="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-2 py-0.5 rounded-full">
+                        <span class="inline-block bg-forest-100 text-forest-700 text-xs font-semibold px-2 py-0.5 rounded-full">
                             <?= htmlspecialchars($c2['status'] ?? '—') ?>
                         </span>
                     </td>

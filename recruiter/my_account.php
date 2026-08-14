@@ -1,8 +1,8 @@
 <?php
 session_start();
-include __DIR__ . "/../../config/database/connect.php";
+include __DIR__ . "/../config/database/connect.php";
 include __DIR__ . "/header.php";
-require __DIR__ . "/../../vendor/autoload.php";
+require __DIR__ . "/../vendor/autoload.php";
 use PHPMailer\PHPMailer\PHPMailer;
 
 if (!isset($_SESSION['admin_id'])) {
@@ -135,7 +135,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             <input type="text" name="username" value="<?= htmlspecialchars($admin['username']) ?>"
                    class="w-full border border-gray-300 rounded-lg p-2 mb-3" required>
             <button type="submit" name="update_username"
-                    class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Save Username</button>
+                    class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">Save Username</button>
         </form>
     </div>
 
@@ -146,7 +146,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             <input type="email" name="email" value="<?= htmlspecialchars($admin['email']) ?>"
                    class="w-full border border-gray-300 rounded-lg p-2 mb-3" required>
             <button type="submit" name="update_email"
-                    class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Save Email</button>
+                    class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">Save Email</button>
         </form>
     </div>
 
@@ -168,7 +168,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 <input type="password" name="confirm_password" class="w-full border border-gray-300 rounded-lg p-2" required>
             </div>
             <button type="submit" name="update_password"
-                    class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Save Password</button>
+                    class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">Save Password</button>
         </form>
     </div>
 
@@ -192,7 +192,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
     </div>
 
     <div class="text-center">
-        <a href="/hrit/hrit_portal" class="text-gray-500 hover:text-red-600 text-sm">Back</a>
+        <a href="hrit_portal" class="text-gray-500 hover:text-red-600 text-sm">Back</a>
     </div>
 </div>
 </body>

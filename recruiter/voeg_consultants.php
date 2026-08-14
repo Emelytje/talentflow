@@ -320,7 +320,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
 <input type="file" id="resume" name="resume" accept="application/pdf,.doc,.docx" ...>
                 <small class="text-gray-500">Max file size: 10MB</small>
             </div>
-            <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Upload CV</button>
+            <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Upload CV</button>
         </form>
 
         <form method="POST" enctype="multipart/form-data" class="bg-white shadow-lg rounded-lg p-8 hidden" id="consultantForm">
@@ -373,7 +373,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 <textarea id="experiences" name="experiences[]" class="w-full border border-black rounded-lg p-2" placeholder="Enter experiences, one per line"><?php echo htmlspecialchars($extracted_work_experience ?: $extracted_experiences); ?></textarea>
             </div>
             <div class="flex justify-between">
-                <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Opslaan</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Opslaan</button>
                 <button type="reset" class="bg-gray-600 text-white px-6 py-3 rounded-lg hover:bg-gray-700 mt-4">Reset</button>
             </div>
         </form>
@@ -416,7 +416,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             const retryBtn   = document.getElementById('retryConvertBtn');
 
             messageDiv.textContent = forceConvert ? 'Omzetten naar Word en verwerken...' : 'Processing CV...';
-            messageDiv.className = 'text-blue-600';
+            messageDiv.className = 'text-forest-600';
             messageDiv.classList.remove('hidden');
             if (retryBtn) retryBtn.classList.add('hidden');
 

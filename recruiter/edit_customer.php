@@ -130,10 +130,10 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                         </div>
                     <?php endforeach; ?>
                 </div>
-                <button type="button" onclick="addPhoneNumberField()" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 mt-2">Add Phone Number</button>
+                <button type="button" onclick="addPhoneNumberField()" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700 mt-2">Add Phone Number</button>
             </div>
 
-            <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Save Changes</button>
+            <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Save Changes</button>
         </form>
         <div class="mt-4 text-center">
             <a href="view_customers" class="bg-gray-600 text-white px-4 py-2 rounded-lg hover:bg-gray-700">Go Back</a>

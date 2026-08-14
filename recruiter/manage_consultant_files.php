@@ -562,7 +562,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                         <input type="hidden" name="delete_file_id" value="<?= (int)$file['id'] ?>">
                                         <button type="submit" class="text-red-600 hover:underline ml-2">Delete</button>
                                     </form>
-                                    <button type="button" class="text-blue-600 hover:underline ml-2" onclick="previewFile(<?= $preview_id ?>)">Preview</button>
+                                    <button type="button" class="text-forest-600 hover:underline ml-2" onclick="previewFile(<?= $preview_id ?>)">Preview</button>
                                 </td>
                             </tr>
                         <?php endforeach; ?>

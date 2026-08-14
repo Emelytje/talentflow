@@ -102,7 +102,7 @@ $solicitanten = $stmt->fetchAll(PDO::FETCH_ASSOC);
         h1 {
             text-align: center;
             color: #fff;
-            background-color: rgb(230, 4, 4);
+            background-color: #234a34;
             padding: 4%;
             font-size: 24px;
             padding-top: 150px;
@@ -127,7 +127,7 @@ $solicitanten = $stmt->fetchAll(PDO::FETCH_ASSOC);
             flex: 1;
         }
         .filters button {
-            background-color: rgb(230, 4, 4);
+            background-color: #234a34;
             color: #fff;
             border: none;
             padding: 10px 15px;
@@ -150,16 +150,16 @@ $solicitanten = $stmt->fetchAll(PDO::FETCH_ASSOC);
             border: 1px solid #ddd;
         }
         th {
-            background-color: rgb(230, 4, 4);
+            background-color: #234a34;
             color: #fff;
             font-weight: bold;
         }
         tr:nth-child(even) { background-color: #f5f5f5; }
         tr:hover { background-color: #fce4ec; }
-        a { color: rgb(230, 4, 4); text-decoration: none; }
+        a { color: #234a34; text-decoration: none; }
         a:hover { text-decoration: underline; }
         button {
-            background-color: rgb(230, 4, 4);
+            background-color: #234a34;
             color: #fff;
             border: none;
             padding: 8px 12px;

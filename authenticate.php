@@ -57,14 +57,15 @@ if (!empty($user['two_fa_enabled'])) {
     try {
         $mail = new PHPMailer(true);
         $mail->isSMTP();
-        $mail->Host       = 'smtp.gmail.com';
+        $secrets = require __DIR__ . '/config/secrets.php';
+        $mail->Host       = $secrets['smtp_host'] ?? 'smtp.gmail.com';
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'hrit.reset@gmail.com';
-        $mail->Password   = 'rumz lgap iihz vkpt';
+        $mail->Username   = $secrets['smtp_user'] ?? '';
+        $mail->Password   = $secrets['smtp_pass'] ?? '';
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
-        $mail->Port       = 587;
+        $mail->Port       = $secrets['smtp_port'] ?? 587;
 
-        $mail->setFrom('hrit.reset@gmail.com', 'TalentFlow CRM');
+        $mail->setFrom($secrets['smtp_user'] ?? 'no-reply@talentflow.local', 'TalentFlow CRM');
         $mail->addAddress($user['email']);
 
         $mail->Subject = 'Your login verification code';

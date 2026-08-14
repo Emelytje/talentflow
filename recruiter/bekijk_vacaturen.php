@@ -136,7 +136,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         h1 {
             font-size: 2.5rem;
             font-weight: bold;
-            color:rgb(255, 0, 0);
+            color:#234a34;
         }
         table {
             width: 100%;
@@ -153,7 +153,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             border-bottom: 1px solid #dee2e6;
         }
         table th {
-            background-color:rgb(255, 0, 0);
+            background-color:#234a34;
             color: #ffffff;
             font-weight: bold;
         }
@@ -175,11 +175,11 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             transition: background-color 0.3s ease;
         }
         .btn-blue {
-            background-color:rgb(255, 0, 0);
+            background-color:#234a34;
             color: #ffffff;
         }
         .btn-blue:hover {
-            background-color:rgb(179, 0, 0);
+            background-color:#1c3a29;
         }
         .btn-red {
             background-color: #dc3545;
@@ -203,7 +203,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             font-size: 1rem;
         }
         .form-control:focus {
-            border-color:rgb(255, 0, 0);
+            border-color:#234a34;
             outline: none;
         }
     </style>
@@ -214,7 +214,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
 
         <!-- Action Buttons -->
         <div class="flex justify-start space-x-4 mb-6">
-            <a href="voeg_vacaturen" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Vacature toevoegen</a>
+            <a href="voeg_vacaturen" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">Vacature toevoegen</a>
         </div>
 
         <div class="flex gap-6">
@@ -262,7 +262,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                         <?php foreach ($result as $row): ?>
                         <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition">
                             <div class="flex justify-end gap-2 mb-4">
-                                <a href="vacature_details?id=<?php echo $row['id']; ?>" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Bekijk</a>
+                                <a href="vacature_details?id=<?php echo $row['id']; ?>" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700 transition">Bekijk</a>
                                 <form method="POST" action="delete_vacature">
                                     <input type="hidden" name="vacature_id" value="<?php echo $row['id']; ?>">
                                     <button type="submit" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700">Delete</button>
@@ -284,7 +284,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                 echo '<p class="text-gray-400 text-sm italic">Ingevoerd als tekst</p>';
                             } elseif (file_exists($file_path)) {
                                 if (in_array($file_extension, ['pdf', 'doc', 'docx'])) {
-                                    echo '<p class="text-gray-700 text-sm">Download: <a href="' . htmlspecialchars($file_path) . '" target="_blank" class="text-blue-600 hover:underline">Bekijk document</a></p>';
+                                    echo '<p class="text-gray-700 text-sm">Download: <a href="' . htmlspecialchars($file_path) . '" target="_blank" class="text-forest-600 hover:underline">Bekijk document</a></p>';
                                 } else {
                                     echo '<p class="text-gray-400 text-sm italic">Geen bestand beschikbaar</p>';
                                 }

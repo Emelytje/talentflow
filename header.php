@@ -115,16 +115,16 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         <a href="/" class="font-bold leading-tight flex items-center gap-2"><span class="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-copper-500 text-white text-lg">🍃</span><span class="leading-tight"><span class="block text-2xl text-forest-700">Talent<span class="text-copper-500">Flow</span></span><span class="block text-[10px] tracking-[0.2em] uppercase text-forest-600/70">CRM Portaal</span></span></a>
 
         <ul class="hidden md:flex items-center" style="gap:28px; flex-wrap:nowrap;">
-            <li><a href="recruiter/bekijk_vacaturen"   class="text-gray-700 hover:text-indigo-600 transition">View Jobs</a></li>
-            <li><a href="recruiter/bekijk_consultants" class="text-gray-700 hover:text-indigo-600 transition">View Consultants</a></li>
-            <li><a href="recruiter/solicitanten"       class="text-gray-700 hover:text-indigo-600 transition">View Applicants</a></li>
+            <li><a href="recruiter/bekijk_vacaturen"   class="text-gray-700 hover:text-forest-600 transition">View Jobs</a></li>
+            <li><a href="recruiter/bekijk_consultants" class="text-gray-700 hover:text-forest-600 transition">View Consultants</a></li>
+            <li><a href="recruiter/solicitanten"       class="text-gray-700 hover:text-forest-600 transition">View Applicants</a></li>
             <?php if ($_SESSION['type_id'] == 2): ?>
-                <li><a href="recruiter/view_customers" class="text-gray-700 hover:text-indigo-600 transition">View Customers</a></li>
-                <li><a href="register"    class="text-gray-700 hover:text-indigo-600 transition">Register</a></li>
+                <li><a href="recruiter/view_customers" class="text-gray-700 hover:text-forest-600 transition">View Customers</a></li>
+                <li><a href="register"    class="text-gray-700 hover:text-forest-600 transition">Register</a></li>
             <?php endif; ?>
             <li class="relative group">
-                <button class="text-gray-700 hover:text-indigo-600 transition bg-transparent border-none cursor-pointer flex items-center gap-1">
-                    Links <span class="text-xs">â¾</span>
+                <button class="text-gray-700 hover:text-forest-600 transition bg-transparent border-none cursor-pointer flex items-center gap-1">
+                    Links <span class="text-xs">&#9662;</span>
                 </button>
                 <div class="absolute left-0 top-full w-48 bg-white border border-gray-200 rounded-xl shadow-xl invisible group-hover:visible" style="z-index:99999;">
                     <ul class="py-1">
@@ -134,7 +134,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                             </button>
                         </li>
                         <li>
-                            <button onclick="openTeams()" class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-indigo-600 flex items-center gap-2">
+                            <button onclick="openTeams()" class="w-full text-left px-4 py-2 text-sm text-gray-700 hover:bg-gray-50 hover:text-forest-600 flex items-center gap-2">
                                 Microsoft Teams
                             </button>
                         </li>
@@ -146,16 +146,16 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                     </ul>
                 </div>
             </li>
-            <li><a href="recruiter/my_account" class="text-gray-700 hover:text-indigo-600 transition">My Account</a></li>
+            <li><a href="recruiter/my_account" class="text-gray-700 hover:text-forest-600 transition">My Account</a></li>
             <li><a href="logout" class="text-gray-700 hover:text-red-600 transition">Logout</a></li>
         </ul>
 
         <div class="flex items-center space-x-4">
             <div class="relative notif-wrapper">
-                <button class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 flex items-center gap-2">
+                <button class="bg-forest-700 text-white px-4 py-2 rounded-lg hover:bg-forest-800 flex items-center gap-2">
                     Notifications
                     <?php if ($notif_count > 0): ?>
-                        <span class="bg-white text-red-600 text-xs font-bold rounded-full px-1.5 py-0.5 leading-none">
+                        <span class="bg-white text-forest-700 text-xs font-bold rounded-full px-1.5 py-0.5 leading-none">
                             <?= $notif_count ?>
                         </span>
                     <?php endif; ?>
@@ -174,13 +174,13 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                     $doneUrl = '?mark_done_notif=' . intval($n['id']);
 
                                     if ($isReminder) {
-                                        $badgeCls = 'bg-yellow-100 text-yellow-700';
+                                        $badgeCls = 'bg-copper-100 text-copper-700';
                                         $badgeTxt = 'Reminder';
                                     } elseif ($type === 'meeting') {
                                         $badgeCls = 'bg-purple-100 text-purple-700';
                                         $badgeTxt = 'Meeting';
                                     } else {
-                                        $badgeCls = 'bg-blue-100 text-blue-700';
+                                        $badgeCls = 'bg-forest-100 text-forest-700';
                                         $badgeTxt = 'Task';
                                     }
                                 ?>
@@ -209,7 +209,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                             <li class="px-4 py-4 text-gray-400 text-sm text-center">No new notifications.</li>
                         <?php endif; ?>
                         <li class="px-4 py-2 text-center">
-                            <a href="recruiter/view_all_notifications" class="text-blue-600 hover:underline text-sm">View All</a>
+                            <a href="recruiter/view_all_notifications" class="text-forest-600 hover:underline text-sm">View All</a>
                         </li>
                     </ul>
                 </div>
@@ -217,7 +217,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             <button onclick="toggleDark()" id="darkToggleBtn"
                     title="Dark/Light mode"
                     style="background:transparent; border:none; cursor:pointer; font-size:1.3rem; margin-left:20px; margin-right:8px;">
-                ð
+                &#127769;
             </button>
         </div>
 
@@ -262,11 +262,11 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
     function toggleDark() {
         const isDark = document.documentElement.classList.toggle('dark');
         localStorage.setItem('talentflow_dark', isDark ? '1' : '0');
-        document.getElementById('darkToggleBtn').textContent = isDark ? 'âï¸' : 'ð';
+        document.getElementById('darkToggleBtn').textContent = isDark ? '\u2600\uFE0F' : '\uD83C\uDF19';
     }
     document.addEventListener('DOMContentLoaded', function() {
         const btn = document.getElementById('darkToggleBtn');
-        if (btn) btn.textContent = localStorage.getItem('talentflow_dark') === '1' ? 'âï¸' : 'ð';
+        if (btn) btn.textContent = localStorage.getItem('talentflow_dark') === '1' ? '\u2600\uFE0F' : '\uD83C\uDF19';
     });
 
 </script>

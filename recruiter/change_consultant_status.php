@@ -88,7 +88,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 <option value="Hrit" <?= $consultant['status'] === 'Hrit' ? 'selected' : '' ?>>Hrit</option>
                 <option value="Rejected" <?= $consultant['status'] === 'Rejected' ? 'selected' : '' ?>>Rejected</option>
             </select>
-            <button type="submit" class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">Save</button>
+            <button type="submit" class="mt-4 bg-forest-500 text-white px-4 py-2 rounded-lg hover:bg-forest-600">Save</button>
             <a href="bekijk_consultants" class="mt-4 inline-block bg-gray-500 text-white px-4 py-2 rounded-lg hover:bg-gray-600">Cancel</a>
         </form>
     </div>

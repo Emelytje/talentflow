@@ -4,14 +4,14 @@
   #hrit-lang-btn {
     margin-left:auto; margin-right:10px;
     display:flex; align-items:center; gap:5px;
-    background:none; border:2px solid #A50000; color:#A50000;
+    background:none; border:2px solid #234a34; color:#234a34;
     font-family:'DM Sans',sans-serif; font-size:0.78rem; font-weight:700;
     letter-spacing:0.08em; text-transform:uppercase;
     padding:5px 13px; border-radius:20px; cursor:pointer;
     transition:background 0.2s,color 0.2s;
     white-space:nowrap; flex-shrink:0; z-index:1003; line-height:1;
   }
-  #hrit-lang-btn:hover { background:#A50000; color:#fff; }
+  #hrit-lang-btn:hover { background:#234a34; color:#fff; }
   #hrit-lang-btn .hl-spinner {
     display:none; width:12px; height:12px;
     border:2px solid currentColor; border-top-color:transparent;
@@ -23,13 +23,13 @@
   @keyframes hl-spin { to{transform:rotate(360deg);} }
 
   #hrit-dark-btn {
-    background:none; border:2px solid #A50000; color:#A50000;
+    background:none; border:2px solid #234a34; color:#234a34;
     font-size:1rem; width:36px; height:36px; border-radius:50%;
     cursor:pointer; display:flex; align-items:center; justify-content:center;
     margin-right:10px; transition:background 0.2s,color 0.2s;
     flex-shrink:0; z-index:1003;
   }
-  #hrit-dark-btn:hover { background:#A50000; color:#fff; }
+  #hrit-dark-btn:hover { background:#234a34; color:#fff; }
   body.dark-mode #hrit-dark-btn { border-color:#f87171; color:#f87171; }
   body.dark-mode #hrit-dark-btn:hover { background:#f87171; color:#111827; }
   body.dark-mode #hrit-lang-btn { border-color:#f87171; color:#f87171; }
@@ -37,7 +37,7 @@
 
   #scroll-top-btn {
     position:fixed; bottom:80px; right:24px;
-    width:44px; height:44px; background:#A50000; color:white;
+    width:44px; height:44px; background:#234a34; color:white;
     border:none; border-radius:50%; font-size:1.3rem; cursor:pointer;
     z-index:9998; display:flex; align-items:center; justify-content:center;
     box-shadow:0 4px 14px rgba(165,0,0,0.35);
@@ -46,7 +46,7 @@
     pointer-events:none;
   }
   #scroll-top-btn.visible { opacity:1; transform:translateY(0); pointer-events:auto; }
-  #scroll-top-btn:hover { background:#7a0000; }
+  #scroll-top-btn:hover { background:#1c3a29; }
   body.dark-mode #scroll-top-btn { background:#f87171; color:#111827; }
 
   #hrit-toast {
@@ -59,7 +59,7 @@
     transition:opacity 0.28s,transform 0.28s; pointer-events:none;
   }
   #hrit-toast.hl-show { opacity:1; transform:translateY(0); }
-  #hrit-toast.hl-err  { background:#A50000; }
+  #hrit-toast.hl-err  { background:#234a34; }
 
   @media(max-width:768px){
     #hrit-lang-btn { margin-right:58px; font-size:0.7rem; padding:4px 10px; }
@@ -69,7 +69,7 @@
 </style>
 
 <nav class="navbar">
-  <a href="home"><img src="images/logo.png" style="height:60px;width:auto;"></a>
+  <a href="home"><span class="inline-flex items-center gap-2"><span style="display:inline-flex;height:34px;width:34px;align-items:center;justify-content:center;border-radius:9px;background:#8b5e3c;color:#fff;font-size:18px;">🍃</span><span style="font-weight:800;font-size:22px;color:#234a34;line-height:1;">Talent<span style="color:#8b5e3c;">Flow</span></span></span></a>
   <div class="hamburger"><div></div><div></div><div></div></div>
   <ul class="menu">
     <li><a href="home">Home</a></li>

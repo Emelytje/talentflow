@@ -200,14 +200,14 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         <div class="mb-5">
             <label class="block text-gray-700 font-bold mb-1" data-nl="Vacature Naam" data-en="Vacancy Name">Vacature Naam</label>
             <input type="text" name="vacancy_name" required
-                class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-forest-400">
         </div>
 
         <!-- Stad -->
         <div class="mb-5">
             <label class="block text-gray-700 font-bold mb-1" data-nl="Stad" data-en="City">Stad</label>
             <input type="text" name="city" required
-                class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-forest-400">
         </div>
 
         <!-- Positie -->
@@ -224,8 +224,8 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             <input type="text" id="pos_search" placeholder="Zoek positie..."
                 data-nl-ph="Zoek positie..." data-en-ph="Search position..."
                 oninput="filterList('pos_list',this.value)"
-                class="border border-gray-300 rounded-lg p-2 w-full mb-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
-            <div id="pos_selected" class="hidden text-sm font-medium text-blue-700 mb-1">
+                class="border border-gray-300 rounded-lg p-2 w-full mb-2 text-sm focus:outline-none focus:ring-2 focus:ring-forest-400">
+            <div id="pos_selected" class="hidden text-sm font-medium text-forest-700 mb-1">
                 ✓ <span data-nl="Geselecteerd" data-en="Selected">Geselecteerd</span>: <span id="pos_sel_name"></span>
             </div>
             <p class="text-xs text-gray-400 mb-1" data-nl="Klik op een positie om te selecteren" data-en="Click a position to select it">Klik op een positie om te selecteren</p>
@@ -252,8 +252,8 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             <input type="text" id="cust_search" placeholder="Zoek klant..."
                 data-nl-ph="Zoek klant..." data-en-ph="Search customer..."
                 oninput="filterList('cust_list',this.value)"
-                class="border border-gray-300 rounded-lg p-2 w-full mb-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400">
-            <div id="cust_selected" class="hidden text-sm font-medium text-blue-700 mb-1">
+                class="border border-gray-300 rounded-lg p-2 w-full mb-2 text-sm focus:outline-none focus:ring-2 focus:ring-forest-400">
+            <div id="cust_selected" class="hidden text-sm font-medium text-forest-700 mb-1">
                 ✓ <span data-nl="Geselecteerd" data-en="Selected">Geselecteerd</span>: <span id="cust_sel_name"></span>
             </div>
             <p class="text-xs text-gray-400 mb-1" data-nl="Klik op een klant om te selecteren" data-en="Click a customer to select it">Klik op een klant om te selecteren</p>
@@ -294,13 +294,13 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                     placeholder="Plak hier de vacaturetekst..."
                     data-nl-ph="Plak hier de vacaturetekst..."
                     data-en-ph="Paste the vacancy text here..."
-                    class="w-full border border-gray-300 rounded-lg p-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-400 resize-y"></textarea>
+                    class="w-full border border-gray-300 rounded-lg p-3 text-sm focus:outline-none focus:ring-2 focus:ring-forest-400 resize-y"></textarea>
             </div>
             <input type="hidden" name="input_method" id="input_method" value="file">
         </div>
 
         <button type="submit"
-            class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 font-medium w-full transition"
+            class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 font-medium w-full transition"
             data-nl="Opslaan" data-en="Save">Opslaan</button>
     </form>
 </div>

@@ -136,7 +136,7 @@ $action_icons = [
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TalentFlow Portaal</title>
-    <link rel="shortcut icon" href="config/image/favicon/H_Logo.ico" type="image/x-icon">
+    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23234a34%22/><text x=%2216%22 y=%2222%22 font-size=%2218%22 text-anchor=%22middle%22>🍃</text></svg>" type="image/x-icon">
     <script src="https://cdn.tailwindcss.com"></script>
 <!-- TalentFlow forest remap -->
 <script>
@@ -224,7 +224,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                     <td class="px-6 py-3">
                                         <div class="flex gap-2">
                                             <a href="recruiter/edit_consultant?consultant_id=<?= (int)$cv['id'] ?>"
-                                               class="text-blue-600 hover:text-blue-800 text-xs px-2 py-1 border border-blue-200 rounded hover:bg-blue-50">
+                                               class="text-forest-600 hover:text-forest-800 text-xs px-2 py-1 border border-forest-200 rounded hover:bg-forest-50">
                                                 Profile
                                           
                                            

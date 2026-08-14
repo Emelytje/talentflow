@@ -125,7 +125,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             <div class="text-gray-500 text-sm mt-1">Actions today</div>
         </div>
         <div class="bg-white rounded-xl shadow p-4 text-center">
-            <div class="text-3xl font-bold text-blue-600"><?= $week_count ?></div>
+            <div class="text-3xl font-bold text-forest-600"><?= $week_count ?></div>
             <div class="text-gray-500 text-sm mt-1">Actions this week</div>
         </div>
         <div class="bg-white rounded-xl shadow p-4 text-center">
@@ -186,7 +186,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
     <div class="bg-white rounded-xl shadow overflow-hidden">
         <table class="w-full text-sm">
             <thead>
-                <tr class="bg-red-600 text-white">
+                <tr class="bg-forest-700 text-white">
                     <th class="px-4 py-3 text-left w-40">Date & time</th>
                     <th class="px-4 py-3 text-left w-32">User</th>
                     <th class="px-4 py-3 text-left">Action</th>
@@ -204,10 +204,10 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                     $colors = [
                         'green'  => 'bg-green-100 text-green-700',
                         'red'    => 'bg-red-100 text-red-700',
-                        'yellow' => 'bg-yellow-100 text-yellow-700',
-                        'blue'   => 'bg-blue-100 text-blue-700',
+                        'yellow' => 'bg-copper-100 text-copper-700',
+                        'blue'   => 'bg-forest-100 text-forest-700',
                         'purple' => 'bg-purple-100 text-purple-700',
-                        'indigo' => 'bg-indigo-100 text-indigo-700',
+                        'indigo' => 'bg-forest-100 text-forest-700',
                         'gray'   => 'bg-gray-100 text-gray-700',
                     ];
                     $badge = $colors[$color] ?? $colors['gray'];

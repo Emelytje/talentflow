@@ -103,7 +103,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                             <td class="border border-gray-300 px-4 py-2"><?= htmlspecialchars($contact['phone_number']) ?></td>
                             <td class="border border-gray-300 px-4 py-2"><?= htmlspecialchars($contact['customer_name']) ?></td>
                             <td class="border border-gray-300 px-4 py-2">
-                                <button onclick="editContact(<?= $contact['id'] ?>, '<?= htmlspecialchars($contact['name']) ?>', '<?= htmlspecialchars($contact['email']) ?>', '<?= htmlspecialchars($contact['phone_number']) ?>')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600">Edit</button>
+                                <button onclick="editContact(<?= $contact['id'] ?>, '<?= htmlspecialchars($contact['name']) ?>', '<?= htmlspecialchars($contact['email']) ?>', '<?= htmlspecialchars($contact['phone_number']) ?>')" class="bg-copper-500 text-white px-4 py-2 rounded-lg hover:bg-copper-600">Edit</button>
                             </td>
                         </tr>
                         <?php endforeach; ?>
@@ -131,7 +131,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                     <label for="contact_phone" class="block text-gray-700 font-bold">Phone Number</label>
                     <input type="text" id="contact_phone" name="contact_phone" class="w-full border border-black rounded-lg p-2" required>
                 </div>
-                <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">Save Changes</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700">Save Changes</button>
                 <button type="button" onclick="closeEditForm()" class="bg-gray-600 text-white px-6 py-3 rounded-lg hover:bg-gray-700">Cancel</button>
             </form>
         </div>

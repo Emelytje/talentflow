@@ -832,7 +832,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                     Download Word rapport (top 30)
                 </a>
                 <button onclick="document.getElementById('rapport-modal').classList.remove('hidden')"
-                        class="inline-block bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition text-sm font-medium">
+                        class="inline-block bg-forest-600 text-white px-6 py-2 rounded hover:bg-forest-700 transition text-sm font-medium">
                     Bekijk rapport
                 </button>
             </div>
@@ -882,7 +882,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                         <td class="px-4 py-2"><?= htmlspecialchars($cn['email'] ?? ''); ?></td>
                         <td class="px-4 py-2"><?= htmlspecialchars($cn['phone_number'] ?? ''); ?></td>
                         <td class="px-4 py-2"><?= htmlspecialchars($cn['place'] ?? ''); ?></td>
-                        <td class="px-4 py-2 text-right font-bold <?= $pct >= 75 ? 'text-green-600' : ($pct >= 50 ? 'text-yellow-600' : 'text-red-500'); ?>">
+                        <td class="px-4 py-2 text-right font-bold <?= $pct >= 75 ? 'text-green-600' : ($pct >= 50 ? 'text-copper-600' : 'text-red-500'); ?>">
                             <?= $pct; ?>%
                         </td>
                     </tr>

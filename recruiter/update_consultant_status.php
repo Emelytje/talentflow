@@ -94,7 +94,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                         <option value="Recruitment and Selection" <?= $consultant['status'] === 'Recruitment and Selection' ? 'selected' : '' ?>>Recruitment and Selection</option>
                     </select>
                 </div>
-                <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Save Status</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Save Status</button>
             </form>
         </div>
         <div class="mt-4 text-center">

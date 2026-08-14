@@ -157,7 +157,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                     <input type="hidden" name="delete_contact_id" value="<?= $contact['id'] ?>">
                                     <button type="submit" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700">Delete</button>
                                 </form>
-                                <button onclick="editContact(<?= $contact['id'] ?>, '<?= htmlspecialchars($contact['name']) ?>', '<?= htmlspecialchars($contact['email']) ?>', '<?= htmlspecialchars($contact['phone_number']) ?>', '<?= htmlspecialchars($contact['function']) ?>')" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600">Edit</button>
+                                <button onclick="editContact(<?= $contact['id'] ?>, '<?= htmlspecialchars($contact['name']) ?>', '<?= htmlspecialchars($contact['email']) ?>', '<?= htmlspecialchars($contact['phone_number']) ?>', '<?= htmlspecialchars($contact['function']) ?>')" class="bg-copper-500 text-white px-4 py-2 rounded-lg hover:bg-copper-600">Edit</button>
                             </td>
                         </tr>
                         <?php endforeach; ?>
@@ -189,7 +189,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                     <label for="contact_function" class="block text-gray-700 font-bold">Function</label>
                     <input type="text" id="contact_function" name="contact_function" class="w-full border border-black rounded-lg p-2" required>
                 </div>
-                <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">Save Contact Person</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700">Save Contact Person</button>
             </form>
         </div>
 

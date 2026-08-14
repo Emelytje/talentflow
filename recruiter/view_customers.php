@@ -101,7 +101,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         }
         .btn-blue { background-color: #2563eb; color: white; }
         .btn-blue:hover { background-color: #1d4ed8; }
-        .btn-red { background-color: rgb(220, 4, 4); color: white; }
+        .btn-red { background-color: #234a34; color: white; }
         .btn-red:hover { background-color: #b71c1c; }
         .btn-yellow { background-color: #eab308; color: white; }
         .btn-yellow:hover { background-color: #ca8a04; }
@@ -139,11 +139,11 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             margin-bottom: 10px;
             box-sizing: border-box;
         }
-        .filter-panel input:focus { border-color: rgb(220,4,4); outline: none; }
+        .filter-panel input:focus { border-color: #234a34; outline: none; }
         .filter-panel button {
             width: 100%;
             padding: 8px;
-            background-color: rgb(220, 4, 4);
+            background-color: #234a34;
             color: white;
             border: none;
             border-radius: 6px;
@@ -162,7 +162,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             box-shadow: 0 4px 6px rgba(0,0,0,0.1);
         }
         table th {
-            background-color: rgb(220, 4, 4);
+            background-color: #234a34;
             color: #ffffff;
             font-weight: bold;
             padding: 12px 16px;
@@ -175,7 +175,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         }
         table tr:hover { background-color: #fce4ec; }
         .open-btn {
-            background-color: rgb(220, 4, 4);
+            background-color: #234a34;
             color: white;
             padding: 6px 14px;
             border-radius: 6px;
@@ -207,9 +207,9 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         <div class="flex justify-between items-center mb-6">
             <h1 class="text-4xl font-bold text-gray-900">Customers</h1>
             <div class="flex space-x-4">
-                <a href="add_customer.php" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Add Customer</a>
+                <a href="add_customer.php" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">Add Customer</a>
                 <button type="button" onclick="submitDeleteForm()" class="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700">Delete Selected</button>
-                <button type="button" onclick="submitEditForm()" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600">Edit Selected</button>
+                <button type="button" onclick="submitEditForm()" class="bg-copper-500 text-white px-4 py-2 rounded-lg hover:bg-copper-600">Edit Selected</button>
             </div>
         </div>
 
@@ -236,7 +236,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                             <input type="text" id="<?= $key ?>" name="<?= $key ?>" value="<?= htmlspecialchars($value) ?>" class="w-full border border-black rounded-lg p-2">
                         </div>
                     <?php endforeach; ?>
-                    <button type="submit" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 w-full mt-4 mb-4">Apply Filters</button>
+                    <button type="submit" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700 w-full mt-4 mb-4">Apply Filters</button>
                 </form>
             </div>
 
@@ -262,7 +262,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                 <td onclick="event.stopPropagation()"><a href="#" onclick="openMail('<?= htmlspecialchars($row['email'], ENT_QUOTES) ?>'); return false;"><?= htmlspecialchars($row['email']) ?> &#9993;</a> <a href="#" onclick="openTeamsChat('<?= htmlspecialchars($row['email'], ENT_QUOTES) ?>'); return false;" title="Open in Teams">💬</a></td>
                                 <td><?= htmlspecialchars($row['address']) ?></td>
                                 <td>
-                                    <a href="view_customer_details.php?customer_id=<?= $row['id'] ?>" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Open</a>
+                                    <a href="view_customer_details.php?customer_id=<?= $row['id'] ?>" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">Open</a>
                                 </td>
                             </tr>
                             <?php endforeach; ?>

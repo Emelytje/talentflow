@@ -119,7 +119,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                         <?php endforeach; ?>
                     </select>
                 </div>
-                <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Next</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Next</button>
             </form>
         <?php endif; ?>
 
@@ -143,7 +143,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                         <?php endforeach; ?>
                     </select>
                 </div>
-                <button type="submit" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 mt-4">Add Consultant</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-3 rounded-lg hover:bg-forest-700 mt-4">Add Consultant</button>
             </form>
             <div class="mt-4 text-center">
                 <a href="add_to_vacancy?consultant_id=<?= $consultant_id ?>" class="bg-gray-600 text-white px-4 py-2 rounded-lg hover:bg-gray-700">Go Back</a>

@@ -116,7 +116,7 @@ $lang = $_SESSION['lang'] ?? 'nl';
 
 <nav class="navbar">
     <a href="home" class="logo">
-        <img src="images/logo.png" alt="TalentFlow">
+        <span class="inline-flex items-center gap-2"><span style="display:inline-flex;height:34px;width:34px;align-items:center;justify-content:center;border-radius:9px;background:#8b5e3c;color:#fff;font-size:18px;">🍃</span><span style="font-weight:800;font-size:22px;color:#234a34;line-height:1;">Talent<span style="color:#8b5e3c;">Flow</span></span></span>
     </a>
 
     <ul class="menu">

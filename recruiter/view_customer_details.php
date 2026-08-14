@@ -503,7 +503,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 function statusBadge(string $status): string {
     $map = [
         'not_started' => ['bg-gray-200 text-gray-700',    'Not Started'],
-        'in_progress' => ['bg-yellow-100 text-yellow-800', 'In Progress'],
+        'in_progress' => ['bg-copper-100 text-copper-800', 'In Progress'],
         'done'        => ['bg-green-100 text-green-800',   'Done'],
     ];
     [$cls, $label] = $map[$status] ?? ['bg-gray-200 text-gray-700', ucfirst($status)];
@@ -512,7 +512,7 @@ function statusBadge(string $status): string {
 
 function priorityBadge(string $priority): string {
     $map = [
-        'low'    => ['bg-blue-100 text-blue-700',    'Low'],
+        'low'    => ['bg-forest-100 text-forest-700',    'Low'],
         'medium' => ['bg-orange-100 text-orange-700','Medium'],
         'high'   => ['bg-red-100 text-red-700',      'High'],
     ];
@@ -522,7 +522,7 @@ function priorityBadge(string $priority): string {
 
 function typeBadge(string $type): string {
     $map = [
-        'task'    => ['bg-blue-100 text-blue-700',   'Task'],
+        'task'    => ['bg-forest-100 text-forest-700',   'Task'],
         'meeting' => ['bg-purple-100 text-purple-700','Meeting'],
     ];
     [$cls, $label] = $map[$type] ?? ['bg-gray-100 text-gray-600', ucfirst($type)];
@@ -563,7 +563,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         .card { background-color: #ffffff; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); padding: 24px; margin-bottom: 20px; }
         table { width: 100%; border-collapse: collapse; margin-top: 1rem; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
         table th, table td { padding: 14px 16px; text-align: left; border-bottom: 1px solid #dee2e6; font-size: 0.875rem; }
-        table th { background-color: rgb(255, 0, 0); color: #ffffff; font-weight: bold; }
+        table th { background-color: #234a34; color: #ffffff; font-weight: bold; }
         table tr:hover td { background-color: #f1f3f5; }
         .popup { display: none; position: fixed; top: 8%; left: 50%; transform: translate(-50%, 0); background-color: white; box-shadow: 0 8px 30px rgba(0,0,0,0.18); border-radius: 8px; padding: 24px; z-index: 1000; min-width: 520px; max-width: 680px; width: 94%; max-height: 88vh; overflow-y: auto; }
         .popup-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); z-index: 999; }
@@ -606,7 +606,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
         <h2><?= htmlspecialchars($customer['name']) ?></h2>
         <p><strong>Phone Number:</strong> <?= htmlspecialchars($customer['phone_number']) ?></p>
         <p><strong>Email:</strong>
-            <a href="#" onclick="openMail('<?= htmlspecialchars($customer['email'], ENT_QUOTES) ?>'); return false;" class="text-blue-600 hover:underline"><?= htmlspecialchars($customer['email']) ?> &#9993;</a>
+            <a href="#" onclick="openMail('<?= htmlspecialchars($customer['email'], ENT_QUOTES) ?>'); return false;" class="text-forest-600 hover:underline"><?= htmlspecialchars($customer['email']) ?> &#9993;</a>
             <a href="#" onclick="openTeamsChat('<?= htmlspecialchars($customer['email'], ENT_QUOTES) ?>'); return false;" title="Open in Teams" class="ml-1">&#128172;</a>
         </p>
         <p><strong>Address:</strong> <?= htmlspecialchars($customer['address']) ?></p>
@@ -633,7 +633,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
             </div>
             <form method="POST" enctype="multipart/form-data" id="cust-contract-form">
                 <input type="hidden" name="upload_customer_contract" value="1">
-                <label class="cursor-pointer inline-block bg-blue-600 text-white text-sm px-3 py-1 rounded-lg hover:bg-blue-700">
+                <label class="cursor-pointer inline-block bg-forest-600 text-white text-sm px-3 py-1 rounded-lg hover:bg-forest-700">
                     + Add Contract
                     <input type="file" name="customer_contract" accept=".pdf,.doc,.docx" class="hidden" onchange="this.closest('form').submit()">
                 </label>
@@ -643,7 +643,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
 
     <!-- ===== ADD TASK BUTTON ===== -->
     <div class="text-left mb-4">
-        <button onclick="openTaskPopup()" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">+ Add Task</button>
+        <button onclick="openTaskPopup()" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">+ Add Task</button>
     </div>
 
     <!-- ===== ADD TASK POPUP ===== -->
@@ -686,7 +686,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 </select>
             </div>
             <div class="flex justify-between mt-4">
-                <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Save</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-2 rounded-lg hover:bg-forest-700">Save</button>
                 <button type="button" onclick="closeTaskPopup()" class="bg-gray-500 text-white px-6 py-2 rounded-lg hover:bg-gray-600">Cancel</button>
             </div>
         </form>
@@ -732,7 +732,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 </select>
             </div>
             <div class="flex justify-between mt-4">
-                <button type="submit" class="bg-yellow-500 text-white px-6 py-2 rounded-lg hover:bg-yellow-600">Save Changes</button>
+                <button type="submit" class="bg-copper-500 text-white px-6 py-2 rounded-lg hover:bg-copper-600">Save Changes</button>
                 <button type="button" onclick="closeEditTaskPopup()" class="bg-gray-500 text-white px-6 py-2 rounded-lg hover:bg-gray-600">Cancel</button>
             </div>
         </form>
@@ -904,7 +904,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                 <input type="number" step="0.01" name="cons_rate_freelancer" id="ecp_rate_freelancer" class="w-full border border-gray-300 rounded-lg p-2 text-sm" placeholder="0.00">
             </div>
             <div class="flex gap-3 mt-4">
-                <button type="submit" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Save Profile</button>
+                <button type="submit" class="bg-forest-600 text-white px-6 py-2 rounded-lg hover:bg-forest-700">Save Profile</button>
                 <a id="ecp_status_link" href="#" class="bg-purple-600 text-white px-6 py-2 rounded-lg hover:bg-purple-700 text-sm flex items-center">Edit Status</a>
             </div>
         </form>
@@ -973,26 +973,26 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                             )">
                             <td class="font-semibold"><?= htmlspecialchars($consultant['first_name'] . ' ' . $consultant['last_name']) ?></td>
                             <td>
-                                <a href="#" onclick="openMail('<?= htmlspecialchars($consultant['email'], ENT_QUOTES) ?>'); return false;" class="text-blue-600 hover:underline"><?= htmlspecialchars($consultant['email']) ?> &#9993;</a>
+                                <a href="#" onclick="openMail('<?= htmlspecialchars($consultant['email'], ENT_QUOTES) ?>'); return false;" class="text-forest-600 hover:underline"><?= htmlspecialchars($consultant['email']) ?> &#9993;</a>
                                 <a href="#" onclick="openTeamsChat('<?= htmlspecialchars($consultant['email'], ENT_QUOTES) ?>'); return false;" title="Teams" class="ml-1">&#128172;</a>
                             </td>
                             <td><?= htmlspecialchars($consultant['phone_number']) ?></td>
                             <td>
                                 <?php if (!empty($consultant['position_title'])): ?>
-                                    <span class="px-2 py-0.5 bg-indigo-100 text-indigo-700 rounded text-xs font-semibold"><?= htmlspecialchars($consultant['position_title']) ?></span>
+                                    <span class="px-2 py-0.5 bg-forest-100 text-forest-700 rounded text-xs font-semibold"><?= htmlspecialchars($consultant['position_title']) ?></span>
                                 <?php else: ?>
                                     <span class="text-gray-400">—</span>
                                 <?php endif; ?>
                             </td>
                             <td>
                                 <?php if (($consultant['employment_type'] ?? 'payroll') === 'freelancer'): ?>
-                                    <span class="px-2 py-0.5 bg-amber-100 text-amber-700 rounded text-xs font-semibold">Freelancer</span>
+                                    <span class="px-2 py-0.5 bg-copper-100 text-copper-700 rounded text-xs font-semibold">Freelancer</span>
                                 <?php else: ?>
-                                    <span class="px-2 py-0.5 bg-blue-100 text-blue-700 rounded text-xs font-semibold">Payroll</span>
+                                    <span class="px-2 py-0.5 bg-forest-100 text-forest-700 rounded text-xs font-semibold">Payroll</span>
                                 <?php endif; ?>
                             </td>
                             <td><?= !empty($consultant['start_date']) ? htmlspecialchars($consultant['start_date']) : '<span class="text-gray-400">-</span>' ?></td>
-                            <td class="<?= (!empty($consultant['end_date']) && $consultant['end_date'] < date('Y-m-d')) ? 'text-red-600 font-bold' : '' ?>">
+                            <td class="<?= (!empty($consultant['end_date']) && $consultant['end_date'] < date('Y-m-d')) ? 'text-white font-bold' : '' ?>">
                                 <?= !empty($consultant['end_date']) ? htmlspecialchars($consultant['end_date']) : '<span class="text-gray-400">—</span>' ?>
                             </td>
                             <td><?= formatMoney($consultant['daily_rate_client']) ?></td>
@@ -1018,7 +1018,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                 <?php endif; ?>
                                 <form method="POST" enctype="multipart/form-data" class="mt-1">
                                     <input type="hidden" name="upload_contract_consultant_id" value="<?= $consultant['id'] ?>">
-                                    <label class="cursor-pointer inline-block bg-blue-600 text-white text-xs px-2 py-1 rounded hover:bg-blue-700">
+                                    <label class="cursor-pointer inline-block bg-forest-600 text-white text-xs px-2 py-1 rounded hover:bg-forest-700">
                                         + Add Contract
                                         <input type="file" name="contract" accept=".pdf,.doc,.docx" class="hidden" onchange="this.closest('form').submit()">
                                     </label>
@@ -1036,7 +1036,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                         <?= htmlspecialchars(json_encode($consultant['daily_rate_client'] ?? ''), ENT_QUOTES) ?>,
                                         <?= htmlspecialchars(json_encode($consultant['daily_rate_freelancer'] ?? ''), ENT_QUOTES) ?>
                                     )"
-                                    class="bg-blue-600 text-white px-3 py-1 rounded-lg hover:bg-blue-700 text-sm">
+                                    class="bg-forest-600 text-white px-3 py-1 rounded-lg hover:bg-forest-700 text-sm">
                                     Edit
                                 </button>
                             </td>
@@ -1099,7 +1099,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
                                 </form>
                                 <button type="button"
                                     onclick="openEditTaskPopup(<?= $task['id'] ?>, <?= htmlspecialchars(json_encode($task['title'] ?? ''), ENT_QUOTES) ?>, <?= htmlspecialchars(json_encode($task['description'] ?? ''), ENT_QUOTES) ?>, <?= htmlspecialchars(json_encode($task['task'] ?? ''), ENT_QUOTES) ?>, '<?= htmlspecialchars($task['due_date'] ?? '', ENT_QUOTES) ?>', '<?= htmlspecialchars($task['priority'] ?? 'medium', ENT_QUOTES) ?>', '<?= htmlspecialchars($task['type'] ?? 'task', ENT_QUOTES) ?>')"
-                                    class="bg-yellow-500 text-white px-3 py-1 text-xs rounded-lg hover:bg-yellow-600">
+                                    class="bg-copper-500 text-white px-3 py-1 text-xs rounded-lg hover:bg-copper-600">
                                     Edit
                                 </button>
                                 <form method="POST" class="inline">
@@ -1121,7 +1121,7 @@ html:not(.dark) .bg-gray-100{background-color:#f1ebdd;}
     <!-- ===== CONTACT PERSONS ===== -->
     <div class="card">
         <h2 class="text-xl font-bold mb-4">Contact Persons</h2>
-        <a href="view_contact_persons?customer_id=<?= $customer_id ?>" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">View Contact Persons</a>
+        <a href="view_contact_persons?customer_id=<?= $customer_id ?>" class="bg-forest-600 text-white px-4 py-2 rounded-lg hover:bg-forest-700">View Contact Persons</a>
     </div>
 
     <div class="text-center mb-8">
@@ -1183,8 +1183,8 @@ function validateConsultantForm() {
 function selectAddPosition(id, title, el) {
     document.getElementById('add_position_id_hidden').value = id;
     document.getElementById('add_position_label').textContent = title;
-    document.querySelectorAll('.add-position-item').forEach(i => i.classList.remove('bg-blue-100', 'font-semibold'));
-    el.classList.add('bg-blue-100', 'font-semibold');
+    document.querySelectorAll('.add-position-item').forEach(i => i.classList.remove('bg-forest-100', 'font-semibold'));
+    el.classList.add('bg-forest-100', 'font-semibold');
 }
 
 function filterAddPositions() {
@@ -1284,11 +1284,11 @@ function openEditConsPopup(id, name, positionId, startDate, endDate, empType, ra
     toggleFreelancerRate(empType || 'payroll');
 
     // Highlight selected position in list
-    document.querySelectorAll('.position-item').forEach(el => el.classList.remove('bg-blue-100', 'font-semibold'));
+    document.querySelectorAll('.position-item').forEach(el => el.classList.remove('bg-forest-100', 'font-semibold'));
     if (positionId) {
         const found = document.querySelector('.position-item[data-id="' + positionId + '"]');
         if (found) {
-            found.classList.add('bg-blue-100', 'font-semibold');
+            found.classList.add('bg-forest-100', 'font-semibold');
             document.getElementById('ecp_position_label').textContent = found.querySelector('span') ? found.querySelector('span').textContent : found.textContent.trim();
             found.scrollIntoView({ block: 'nearest' });
         }
@@ -1305,8 +1305,8 @@ function toggleFreelancerRate(type) {
 
 function selectPosition(id, el) {
     document.getElementById('ecp_position').value = id;
-    document.querySelectorAll('.position-item').forEach(i => i.classList.remove('bg-blue-100', 'font-semibold'));
-    el.classList.add('bg-blue-100', 'font-semibold');
+    document.querySelectorAll('.position-item').forEach(i => i.classList.remove('bg-forest-100', 'font-semibold'));
+    el.classList.add('bg-forest-100', 'font-semibold');
     const label = el.querySelector('span') ? el.querySelector('span').textContent : el.textContent.trim();
     document.getElementById('ecp_position_label').textContent = label;
 }

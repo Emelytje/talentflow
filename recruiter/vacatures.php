@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vacatures - Hrit</title>
+    <title>Vacatures - TalentFlow</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="responsive.css">
-    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <link rel="shortcut icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%227%22 fill=%22%23234a34%22/><text x=%2216%22 y=%2222%22 font-size=%2218%22 text-anchor=%22middle%22>🍃</text></svg>" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -63,12 +63,12 @@
             font-size: 1em;
             padding: 10px 15px;
             border-radius: 5px;
-            background-color: #A50000;
+            background-color: #234a34;
             display: inline-block;
             margin-top: 10px;
             width: 80%;
         }
-        .vacature a:hover { background-color: #7a0000; }
+        .vacature a:hover { background-color: #1c3a29; }
 
         .intro-section {
             background-image: url(images/vacature.png);
@@ -92,11 +92,11 @@
             font-size: 1.5rem;
             padding: 10px 20px;
             border-radius: 5px;
-            background-color: #A50000;
+            background-color: #234a34;
             margin-top: 20px;
             width: auto;
         }
-        .intro-section a:hover { background-color: #7a0000; }
+        .intro-section a:hover { background-color: #1c3a29; }
         .intro-section b {
             font-family: 'Playfair Display', Georgia, serif;
             font-size: 2.5rem;
@@ -104,7 +104,7 @@
             padding-left: 12px;
         }
         .text3-vac img {
-            border-top: #A50000 10px solid;
+            border-top: #234a34 10px solid;
             width: 50%;
             height: auto;
             margin-top: 20px;
@@ -126,7 +126,7 @@
             display: inline-block;
             margin: 10px auto;
             padding: 14px 32px;
-            background-color: #A50000;
+            background-color: #234a34;
             color: white;
             border-radius: 8px;
             font-family: 'DM Sans', sans-serif;
@@ -137,7 +137,7 @@
             transition: background 0.2s, transform 0.15s;
             box-shadow: 0 4px 14px rgba(165,0,0,0.25);
         }
-        .open-sollicitatie-btn:hover { background-color: #7a0000; transform: scale(1.03); }
+        .open-sollicitatie-btn:hover { background-color: #1c3a29; transform: scale(1.03); }
         .hrit-overlay {
             display: none; position: fixed; inset: 0;
             background: rgba(0,0,0,0.55); z-index: 99998;
@@ -153,7 +153,7 @@
         @keyframes popIn { from{transform:scale(0.85);opacity:0;} to{transform:scale(1);opacity:1;} }
         .hrit-popup h3 {
             font-family: 'Playfair Display', Georgia, serif;
-            font-size: 1.7rem; color: #A50000;
+            font-size: 1.7rem; color: #234a34;
             margin-bottom: 12px; text-align: center;
         }
         .hrit-popup p {
@@ -172,11 +172,11 @@
         }
         .hrit-popup input[type="file"] { padding: 6px; }
         .hrit-btn-primary {
-            width: 100%; padding: 13px; background: #A50000; color: white;
+            width: 100%; padding: 13px; background: #234a34; color: white;
             border: none; border-radius: 8px; font-family: 'DM Sans', sans-serif;
             font-weight: 700; font-size: 1rem; cursor: pointer; transition: background 0.2s;
         }
-        .hrit-btn-primary:hover { background: #7a0000; }
+        .hrit-btn-primary:hover { background: #1c3a29; }
         .hrit-btn-secondary {
             flex: 1; padding: 12px 20px; background: #f0f0f0; color: #555;
             border: none; border-radius: 8px; font-family: 'DM Sans', sans-serif;
@@ -207,7 +207,7 @@ include 'functies/header.php';
 
 <div class="text2-vac">
     <p>
-        Ben jij klaar voor de volgende stap? Bij <strong>Hrit</strong> verbinden we getalenteerde mensen met bedrijven die écht het verschil maken in <strong>IT, Sales en Admin</strong>. We zoeken geen perfecte cv's, maar gedreven mensen met ambitie en de wil om te groeien.
+        Ben jij klaar voor de volgende stap? Bij <strong>TalentFlow</strong> verbinden we getalenteerde mensen met bedrijven die écht het verschil maken in <strong>IT, Sales en Admin</strong>. We zoeken geen perfecte cv's, maar gedreven mensen met ambitie en de wil om te groeien.
     </p>
     <p>
         Of je nu net begint of al ervaring hebt, bij ons staat jouw ontwikkeling centraal. We begeleiden je van het eerste gesprek tot ver na je start met persoonlijke coaching, eerlijke feedback en een netwerk dat voor je openstaat.
@@ -255,12 +255,12 @@ include 'functies/header.php';
     <button class="open-sollicitatie-btn" onclick="openSolModal()">&#9993; Stuur een open sollicitatie</button>
 </div>
 <div class="text3-vac">
-    <h1 data-aos="fade-up" id="waarom-soliciteren">Waarom solliciteren bij Hrit?</h1>
-    <p data-aos="fade-up">Bij <strong>Hrit</strong> ben je meer dan een kandidaat je bent een partner. We begeleiden je persoonlijk, van het eerste gesprek tot na je start. Eerlijk, transparant en altijd met jouw groei als doel.</p>
+    <h1 data-aos="fade-up" id="waarom-soliciteren">Waarom solliciteren bij TalentFlow?</h1>
+    <p data-aos="fade-up">Bij <strong>TalentFlow</strong> ben je meer dan een kandidaat je bent een partner. We begeleiden je persoonlijk, van het eerste gesprek tot na je start. Eerlijk, transparant en altijd met jouw groei als doel.</p>
     <p data-aos="fade-up">We geloven dat de juiste match verder gaat dan een cv. Daarom nemen we de tijd om jou echt te leren kennen je ambities, je sterktes en de richting waarin jij wil groeien. Zo brengen we je in contact met bedrijven die écht bij jou passen.</p>
     <p data-aos="fade-up">Vragen of wil je eerst kennismaken? Stuur een mailtje naar <strong><a href="mailto:info@hrit.be">info@hrit.be</a></strong> we antwoorden binnen de dag.</p>
-    <a href="over-hrit" data-aos="fade-up" style="display:inline-block; margin-top:1rem; margin-bottom:2rem; padding:12px 28px; background-color:#A50000; color:white; text-decoration:none; border-radius:6px; font-family:'DM Sans',sans-serif; font-weight:600;">Meer over Hrit &rarr;</a>
-    <img src="images/hire.png" alt="Hrit" width="100%" data-aos="fade-up">
+    <a href="over-hrit" data-aos="fade-up" style="display:inline-block; margin-top:1rem; margin-bottom:2rem; padding:12px 28px; background-color:#234a34; color:white; text-decoration:none; border-radius:6px; font-family:'DM Sans',sans-serif; font-weight:600;">Meer over TalentFlow &rarr;</a>
+    <img src="images/hire.png" alt="TalentFlow" width="100%" data-aos="fade-up">
 </div>
 
 <br><br><br><br><br>
@@ -388,7 +388,7 @@ include 'functies/header.php';
 
 <script>
 function hritConfetti(){
-    var colors=['#A50000','#ff4444','#ffffff','#ffcc00','#ff8800','#cc0000','#ffdd00'];
+    var colors=['#234a34','#8b5e3c','#ffffff','#ffcc00','#ff8800','#2c5238','#ffdd00'];
     var canvas=document.createElement('canvas');
     canvas.style.cssText='position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:2147483647;pointer-events:none;';
     document.body.appendChild(canvas);
