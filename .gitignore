@@ -1,10 +1,21 @@
-node_modules
-.next
-out
-.env
-.env*.local
-.data
+# Dependencies (draai: composer install)
+/vendor/
+
+# Geheime configuratie (nooit committen!)
+/config/secrets.php
+
+# Logs
 *.log
+**/logs/*
+!**/logs/.gitkeep
+
+# Uploads / gegenereerde bestanden
+/recruiter/uploads/
+/uploads/
+/tmp/
+
+# OS / editor
 .DS_Store
-next-env.d.ts
-.vercel
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,10 @@
+#sends to error page instead of default when non existin file is trying to be accessed
+ErrorDocument 404 /error.html
+
+#deletes file extentions (change php to html when using html file)
+ReWriteEngine on
+ReWriteCond %{REQUEST_FILENAME} !-d
+ReWriteCond %{REQUEST_FILENAME}.php -f
+ReWriteRule ^(.*)$ $1.php
+AddType application/java script .js
+
