@@ -116,6 +116,15 @@ Model instelbaar via `anthropic_model` (standaard `claude-opus-5`).
 
 ---
 
+## 🔁 Automatisering (n8n)
+
+`workflows/weekly-dev-summary/` bevat een importeerbare n8n-workflow die elke vrijdag om
+17:00 de GitHub-activiteit van een repo (commits, gemergede PR's, gesloten issues) laat
+samenvatten door Claude en het resultaat naar Discord of Slack stuurt (EN/FR).
+Zie de [README](workflows/weekly-dev-summary/README.md) voor de installatie in 5 stappen.
+
+---
+
 ## 🎨 Rebrand (HRIT → TalentFlow)
 
 - Naam en logo overal vervangen door **TalentFlow** (groen woordmerk + koper blad-accent).
